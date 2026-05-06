@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-mou72lboeruz9"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-mou72lboeruz9">
+    <organization identifier="eXe-mou72lboeruz9" structure="hierarchical">
+      <title>Unit 7. “THROUGH WONDERLAND: ALICE’S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES”</title>
+      <item identifier="ITEM-page-mou6kzk2-50fp4n7sw" identifierref="RES-page-mou6kzk2-50fp4n7sw" isvisible="true">
+        <title>THROUGH WONDERLAND: ALICE&#039;S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk3-gdcmxrroc" identifierref="RES-page-mou6kzk3-gdcmxrroc" isvisible="true">
+        <title>Tarea 2.1. PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk5-b5t24uju9" identifierref="RES-page-mou6kzk5-b5t24uju9" isvisible="true">
+        <title>Tarea 2.3. PROTECCIÓN DE DATOS PERSONALES Y GARANTÍA DE DERECHOS DIGITALES</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk5-9ppoltgv2" identifierref="RES-page-mou6kzk5-9ppoltgv2" isvisible="true">
+        <title>Tarea 4.1. DESCRIPCIÓN DEL PRODUCTO FINAL</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk6-g01gb7msx" identifierref="RES-page-mou6kzk6-g01gb7msx" isvisible="true">
+        <title>Tarea 5.1. DOS HERRAMIENTAS DE CURACIÓN</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk6-vx79i1dbg" identifierref="RES-page-mou6kzk6-vx79i1dbg" isvisible="true">
+        <title>Tarea 7.1. LÍNEA TEMPORAL</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk6-7yh1l9gly" identifierref="RES-page-mou6kzk6-7yh1l9gly" isvisible="true">
+        <title>Tarea 6.1. CRITERIOS DE EVALUACIÓN ASOCIADOS A ACTIVIDADES</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk7-soitrdrci" identifierref="RES-page-mou6kzk7-soitrdrci" isvisible="true">
+        <title>Tarea 8.1. INSTRUMENTOS DE EVALUACIÓN</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk7-zme58uvpp" identifierref="RES-page-mou6kzk7-zme58uvpp" isvisible="true">
+        <title>PRESENTACIÓN DE LA SITUACIÓN DEL APRENDIZAJE</title>
+        <item identifier="ITEM-page-mou6kzk7-h5el1dqus" identifierref="RES-page-mou6kzk7-h5el1dqus" isvisible="true">
+          <title>Alice in Wonderland</title>
+        </item>
+      </item>
+      <item identifier="ITEM-page-mou6kzk8-mgrzdzezk" identifierref="RES-page-mou6kzk8-mgrzdzezk" isvisible="true">
+        <title>GUÍA DIDÁCTICA</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk8-f1x6hl70g" identifierref="RES-page-mou6kzk8-f1x6hl70g" isvisible="true">
+        <title>PRINCIPIOS DUA</title>
+      </item>
+      <item identifier="ITEM-page-mou6kzk8-9gf23c6er" identifierref="RES-page-mou6kzk8-9gf23c6er" isvisible="true">
+        <title>INFORMACIÓN GENERAL</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-page-mou6kzk2-50fp4n7sw" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk3-gdcmxrroc" type="webcontent" adlcp:scormtype="sco" href="html/tarea-21-presentacion-y-descripcion-del-proyecto.html">
+      <file href="html/tarea-21-presentacion-y-descripcion-del-proyecto.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk5-b5t24uju9" type="webcontent" adlcp:scormtype="sco" href="html/tarea-23-proteccion-de-datos-personales-y-garantia.html">
+      <file href="html/tarea-23-proteccion-de-datos-personales-y-garantia.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk5-9ppoltgv2" type="webcontent" adlcp:scormtype="sco" href="html/tarea-41-descripcion-del-producto-final.html">
+      <file href="html/tarea-41-descripcion-del-producto-final.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk6-g01gb7msx" type="webcontent" adlcp:scormtype="sco" href="html/tarea-51-dos-herramientas-de-curacion.html">
+      <file href="html/tarea-51-dos-herramientas-de-curacion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk6-vx79i1dbg" type="webcontent" adlcp:scormtype="sco" href="html/tarea-71-linea-temporal.html">
+      <file href="html/tarea-71-linea-temporal.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk6-7yh1l9gly" type="webcontent" adlcp:scormtype="sco" href="html/tarea-61-criterios-de-evaluacion-asociados-a-activ.html">
+      <file href="html/tarea-61-criterios-de-evaluacion-asociados-a-activ.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk7-soitrdrci" type="webcontent" adlcp:scormtype="sco" href="html/tarea-81-instrumentos-de-evaluacion.html">
+      <file href="html/tarea-81-instrumentos-de-evaluacion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk7-zme58uvpp" type="webcontent" adlcp:scormtype="sco" href="html/presentacion-de-la-situacion-del-aprendizaje.html">
+      <file href="html/presentacion-de-la-situacion-del-aprendizaje.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk7-h5el1dqus" type="webcontent" adlcp:scormtype="sco" href="html/alice-in-wonderland.html">
+      <file href="html/alice-in-wonderland.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk8-mgrzdzezk" type="webcontent" adlcp:scormtype="sco" href="html/guia-didactica.html">
+      <file href="html/guia-didactica.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk8-f1x6hl70g" type="webcontent" adlcp:scormtype="sco" href="html/principios-dua.html">
+      <file href="html/principios-dua.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mou6kzk8-9gf23c6er" type="webcontent" adlcp:scormtype="sco" href="html/informacion-general.html">
+      <file href="html/informacion-general.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="content/resources/17e50e69-8f50-c3db-6763-710915b087f9.png"/>
+      <file href="content/resources/d0d523bf-1c86-a470-e9e7-7bbc5244c6f9.png"/>
+      <file href="content/resources/idevice-1777907812549-1iixpi712/Screenshot_2026-05-04_at_21-41-42_Unit_7._THROUGH_WONDERLAND_ALICES_CULTURAL_JOURNEY_ACROSS_ENGLISH_AND_ANDALUSIAN_CITIES_-_eXeLearning.png"/>
+      <file href="content/resources/idevice-1777907812549-1iixpi712/Screenshot_2026-05-04_at_21-41-42_Unit_7._THROUGH_WONDERLAND_ALICES_CULTURAL_JOURNEY_ACROSS_ENGLISH_AND_ANDALUSIAN_CITIES_-_eXeLearning_thumb.png"/>
+      <file href="idevices/download-source-file/download-package-licenses.png"/>
+      <file href="idevices/download-source-file/download-source-file.css"/>
+      <file href="idevices/download-source-file/download-source-file.js"/>
+      <file href="idevices/download-source-file/exequextsq.svg"/>
+      <file href="idevices/external-website/exequextsq.svg"/>
+      <file href="idevices/external-website/external-website.css"/>
+      <file href="idevices/external-website/external-website.js"/>
+      <file href="idevices/image-gallery/exequextsq.svg"/>
+      <file href="idevices/image-gallery/image-gallery.css"/>
+      <file href="idevices/image-gallery/image-gallery.html"/>
+      <file href="idevices/image-gallery/image-gallery.js"/>
+      <file href="idevices/image-gallery/simple-lightbox.min.css"/>
+      <file href="idevices/image-gallery/simple-lightbox.min.js"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js.map"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/bootstrap/bootstrap.min.css.map"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/elpx-manifest.js"/>
+      <file href="libs/exe_elpx_download/exe_elpx_download.js"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/exe_lightbox/exe_lightbox.css"/>
+      <file href="libs/exe_lightbox/exe_lightbox.js"/>
+      <file href="libs/exe_lightbox/exe_lightbox_default_thumb.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_loader.gif"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_next.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_prev.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_x.png"/>
+      <file href="libs/exe_lightbox/exe_lightbox_sprite_y.png"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/fflate/fflate.umd.js"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/icons/activity.png"/>
+      <file href="theme/icons/agreement.png"/>
+      <file href="theme/icons/alert.png"/>
+      <file href="theme/icons/arts.png"/>
+      <file href="theme/icons/ask.png"/>
+      <file href="theme/icons/book.png"/>
+      <file href="theme/icons/calculate.png"/>
+      <file href="theme/icons/case.png"/>
+      <file href="theme/icons/chrono.png"/>
+      <file href="theme/icons/collaborative.png"/>
+      <file href="theme/icons/competencies.png"/>
+      <file href="theme/icons/diary.png"/>
+      <file href="theme/icons/diary_alt.png"/>
+      <file href="theme/icons/discuss.png"/>
+      <file href="theme/icons/download.png"/>
+      <file href="theme/icons/draw.png"/>
+      <file href="theme/icons/english.png"/>
+      <file href="theme/icons/experiment.png"/>
+      <file href="theme/icons/explore.png"/>
+      <file href="theme/icons/file.png"/>
+      <file href="theme/icons/gallery.png"/>
+      <file href="theme/icons/geography.png"/>
+      <file href="theme/icons/guide.png"/>
+      <file href="theme/icons/history.png"/>
+      <file href="theme/icons/info.png"/>
+      <file href="theme/icons/interactive.png"/>
+      <file href="theme/icons/letters.png"/>
+      <file href="theme/icons/listen.png"/>
+      <file href="theme/icons/math.png"/>
+      <file href="theme/icons/music.png"/>
+      <file href="theme/icons/nature.png"/>
+      <file href="theme/icons/objectives.png"/>
+      <file href="theme/icons/observe.png"/>
+      <file href="theme/icons/passport.png"/>
+      <file href="theme/icons/perform.png"/>
+      <file href="theme/icons/piece.png"/>
+      <file href="theme/icons/pieces.png"/>
+      <file href="theme/icons/play.png"/>
+      <file href="theme/icons/present.png"/>
+      <file href="theme/icons/reflection.png"/>
+      <file href="theme/icons/roadmap.png"/>
+      <file href="theme/icons/share.png"/>
+      <file href="theme/icons/sport.png"/>
+      <file href="theme/icons/start.png"/>
+      <file href="theme/icons/stop.png"/>
+      <file href="theme/icons/suitcase.png"/>
+      <file href="theme/icons/technology.png"/>
+      <file href="theme/icons/think.png"/>
+      <file href="theme/icons/think_alt.png"/>
+      <file href="theme/icons/video.png"/>
+      <file href="theme/img/icons.png"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>

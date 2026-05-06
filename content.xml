@@ -1,0 +1,1471 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260506171049PZU3FN</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260506171049GCG1U1</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Unit 7. “THROUGH WONDERLAND: ALICE’S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES”</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>Alice&apos;s cultural journey</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Antonia Esther Sánchez Ballester</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>In this learning situation, students will travel alongside Alice, inspired by Alice in Wonderland, through iconic English-speaking cities such as London and Oxford, and Andalusian cities like Seville. Through this imaginative journey, learners will explore cultural traditions such as Easter at London Zoo, the Oxford-Cambridge Boat Race, St. George’s Day, and the Seville April Fair. Students will develop communicative competence in English while discovering cultural diversity, sustainability, healthy lifestyles, etc.</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778079428386</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mou6kzk2-50fp4n7sw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>THROUGH WONDERLAND: ALICE&apos;S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>THROUGH WONDERLAND: ALICE&apos;S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>THROUGH WONDERLAND: ALICE&apos;S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk2-50fp4n7sw</odePageId>
+      <odeBlockId>20260504222903YJBDJG</odeBlockId>
+      <blockName>Through
+Wonderland: Alice’s Cultural Journey Across English and Andalusian
+Cities</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk2-50fp4n7sw</odePageId>
+          <odeBlockId>20260504222903YJBDJG</odeBlockId>
+          <odeIdeviceId>idevice-1777907812549-1iixpi712</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[<!-- Idevice Example template start --><div class="exe-image-gallery-template"><!-- Idevice content start -->
+            <div class="imageGallery-IDevice">
+                <div class="imageGallery-body"><div id="imageContainer_0" class="imageContainer"> <a idevice-id="idevice-1777907812549-1iixpi712" title="" href="asset://17e50e69-8f50-c3db-6763-710915b087f9.png" class="imageLink">  <div class="imageElement">   <img src="asset://d0d523bf-1c86-a470-e9e7-7bbc5244c6f9.png" height="128" width="128" title="" alt="" titlelink="" author="" authorlink="" license="" licenselink=""/>  </div> </a></div>
+                </div>
+            </div><!-- Idevice content end --></div><!-- Idevice Example template end -->]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777907812549-1iixpi712","img_1":{"img":"asset://17e50e69-8f50-c3db-6763-710915b087f9.png","thumbnail":"asset://d0d523bf-1c86-a470-e9e7-7bbc5244c6f9.png","title":"","linktitle":"","author":"","linkauthor":"","license":""}}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk3-gdcmxrroc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 2.1. PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.1. PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.1. PRESENTACIÓN Y DESCRIPCIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk3-gdcmxrroc</odePageId>
+      <odeBlockId>20260504222903MQSHKF</odeBlockId>
+      <blockName>MY PROJECT</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk3-gdcmxrroc</odePageId>
+          <odeBlockId>20260504222903MQSHKF</odeBlockId>
+          <odeIdeviceId>idevice-1777908635204-2ag67fzwo</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">TÍTULO<br />UNIT 7. “THROUGH WONDERLAND: ALICE’S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES”<br />UNIDAD 7. “A TRAVÉS DEL PAÍS DE LAS MARAVILLAS: EL VIAJE CULTURAL DE ALICIA POR CIUDADES INGLESAS Y ANDALUZAS”<br /></p>
+<p style="text-align: justify;">CENTRO DE INTERÉS<br />Se pretende que el alumnado aprenda/conozca : conocer la riqueza patrimonial y cultural de ciudades inglesas y andaluzas, como, por ejemplo, Londres y Sevilla (lugares emblemáticos, tradiciones, festividades como Easter o la Feria de Abril). Aprender léxico y estructuras lingüísticas relacionadas con viajes, ciudades, gastronomía y vida cotidiana, además de expresiones sociales básicas para interactuar y poder desenvolverse en contextos reales. Además de desarrollar respeto, pensamiento crítico y conciencia social.<br /></p>
+<p style="text-align: justify;">NIVEL AL QUE VA DIRIGIDO<br />Esta situación de aprendizaje va dirigida al alumnado de 3º ESO.<br /></p>
+<p style="text-align: justify;">TEMPORALIZACIÓN<br />Esta situación de aprendizaje tiene una temporalización aproximada de 12 sesiones, más el trabajo que el alumnado tiene que realizar en casa (aproximadamente, del 6 abril al 25 abril)<br /></p>
+<p style="text-align: justify;">MATERIA<br />Esta situación de aprendizaje se va a desarrollar en la materia de Inglés de 3º ESO, trabajando otras materias (Historia, sociales, música, etc.) también (interdisciplinariedad)<br /></p>
+<p style="text-align: justify;">IDIOMA<br />Inglés. En caso de que sea necesario, se reforzarán las explicaciones en español.<br /></p>
+<p style="text-align: justify;">DESCRIPCIÓN GENERAL<br />En primer lugar, se explicarán tanto los objetivos, criterios de evaluación y producto final como contenidos de la unidad didáctica, así como las estructuras básicas de gramática y vocabulario base para poder comenzar nuestra situación de aprendizaje. A continuación, se presentará la situación de aprendizaje en donde, a través del personaje de Alicia, se explicarán los lugares y celebraciones típicas de Londres (The London Eye, Big Ben, etc.) y<br />Andalucía (Sevilla y la Feria de Abril, entre otras). Posteriormente, el alumnado trabajará por parejas o grupos, de manera que cada grupo se centre en una ciudad inglesa y en una provincia andaluza y analice su cultura, patrimonio, gastronomía, fiesta, tradición popular (folklore), etcétera. Todo el trabajo del alumnado será supervisado y guiado por el/la profesor/a. Además, se realizarán actividades en clase y en casa (readings, listenings, etc.)<br />que sirvan de ilustración y refuerzo al alumnado, relacionadas con el contenido que estamos trabajando y tienen que elaborar. Es decir, para poder conocer la riqueza patrimonial y cultural de ciudades inglesas y andaluzas, el alumnado practicará la comprensión oral y escrita mediante vídeos, textos y actividades digitales; la expresión oral a través de role-plays, presentaciones y podcast. Y la expresión escrita se reforzará mediante la<br />creación de textos descriptivos y una guía turística digital.<br /></p>
+<p style="text-align: justify;">El alumnado también reforzará el uso de estructuras gramaticales que se estudiarán durante esta unidad (pasado simple, conectores, descripciones); estrategias de aprendizaje como inferencia, comparación y síntesis de información; el trabajo cooperativo y la participación activa en el aula.<br />Además, los/as alumnos/as desarrollarán, entre otras, la competencia intercultural, comparando culturas inglesa y andaluza; la competencia digital, mediante el uso de herramientas como Canva, Genially, aplicaciones de grabación(Flip, CapCut, etc.), etcétera. Y la conciencia social y medioambiental, vinculada a los ODS (ciudades sostenibles,consumo responsable). Por ello, el producto final será la creación de una guía turística digital por parte de cada pareja o grupo sobre una ciudad inglesa y otra andaluza (nivel patrimonial y cultural: lugares emblemáticos, gastronomía, festividades, tradiciones, etc.) y la elaboración de un podcast o videoblog para reforzar la producción/expresión oral (destreza lingüística activa)<br /></p>
+<p style="text-align: justify;">JUSTIFICACIÓN DE LA ELECCIÓN<br />En la actualidad, una parte significativa del alumnado de Educación Secundaria presenta un conocimiento limitado del patrimonio cultural que le rodea, tanto a nivel local (Andalucía) como internacional (países de habla inglesa). Este desconocimiento no responde a una falta de interés, sino a diversos factores como la influencia de contenidos globalizados, el predominio de aprendizajes descontextualizados o la escasa conexión entre los contenidos académicos y la realidad cercana del alumnado.<br />En muchos casos, el alumnado reconoce elementos culturales populares o estereotipados (como monumentos muy conocidos o festividades ampliamente difundidas), pero carece de una comprensión profunda del valor histórico, social y cultural de estos elementos. Del mismo modo, su conocimiento sobre culturas extranjeras, como la británica, suele ser superficial y basado en referencias mediáticas, sin una verdadera reflexión intercultural. Por ello, resulta fundamental diseñar situaciones de aprendizaje que permitan al alumnado descubrir, comprender y valorar la riqueza cultural tanto de su entorno como de otros contextos. Además, conocer el patrimonio cultural contribuye al desarrollo de una identidad personal y social más sólida, permitiendo al alumnado sentirse parte activa de su entorno y comprender su papel como ciudadano en una sociedad global.<br />La situación de aprendizaje “Through Wonderland: Alice’s Journey Across English and Andalusian Cities” se fundamenta en un enfoque competencial y significativo, en coherencia con la Ley Orgánica 3/2020 (LOMLOE) y el Real Decreto 217/2022. Su diseño parte de la necesidad de contextualizar el aprendizaje del inglés en situaciones reales y cercanas al alumnado, utilizando el viaje cultural como hilo conductor. A través del personaje de Alicia, se crea un entorno narrativo motivador que favorece la implicación del alumnado y facilita la adquisición de aprendizajes significativos. Asimismo, se integra el enfoque de los Objetivos de Desarrollo Sostenible (ODS), especialmente en relación con ciudades sostenibles, consumo responsable y acción por el clima, promoviendo valores de ciudadanía activa y responsable. Desde una perspectiva inclusiva, se aplican los principios del Diseño Universal para el Aprendizaje (DUA), garantizando el acceso, la participación y el progreso de todo el alumnado mediante la diversificación de actividades, recursos y formas de expresión. Incluso, la elaboración de productos finales auténticos (guía turística digital y podcast o videoblog) dota de funcionalidad al aprendizaje, favoreciendo la transferencia a contextos reales. Para llevar a cabo las actividades, es fundamental el uso de las TIC, por lo que en base a lo planteado en la rutina de pensamiento de la tarea 1.1., debemos tener en cuenta que el alumnado tiene que acceder prontamente a la plataforma elegida para no perder tiempo cuando se trabaje en clase. Para el trabajo en clase, es fundamental que al menos uno de la pareja tenga ordenador y acceso a internet.<br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777908635204-2ag67fzwo","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">TÍTULO<br />UNIT 7. “THROUGH WONDERLAND: ALICE’S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES”<br />UNIDAD 7. “A TRAVÉS DEL PAÍS DE LAS MARAVILLAS: EL VIAJE CULTURAL DE ALICIA POR CIUDADES INGLESAS Y ANDALUZAS”<br /></p>\n<p style=\"text-align: justify;\">CENTRO DE INTERÉS<br />Se pretende que el alumnado aprenda/conozca : conocer la riqueza patrimonial y cultural de ciudades inglesas y andaluzas, como, por ejemplo, Londres y Sevilla (lugares emblemáticos, tradiciones, festividades como Easter o la Feria de Abril). Aprender léxico y estructuras lingüísticas relacionadas con viajes, ciudades, gastronomía y vida cotidiana, además de expresiones sociales básicas para interactuar y poder desenvolverse en contextos reales. Además de desarrollar respeto, pensamiento crítico y conciencia social.<br /></p>\n<p style=\"text-align: justify;\">NIVEL AL QUE VA DIRIGIDO<br />Esta situación de aprendizaje va dirigida al alumnado de 3º ESO.<br /></p>\n<p style=\"text-align: justify;\">TEMPORALIZACIÓN<br />Esta situación de aprendizaje tiene una temporalización aproximada de 12 sesiones, más el trabajo que el alumnado tiene que realizar en casa (aproximadamente, del 6 abril al 25 abril)<br /></p>\n<p style=\"text-align: justify;\">MATERIA<br />Esta situación de aprendizaje se va a desarrollar en la materia de Inglés de 3º ESO, trabajando otras materias (Historia, sociales, música, etc.) también (interdisciplinariedad)<br /></p>\n<p style=\"text-align: justify;\">IDIOMA<br />Inglés. En caso de que sea necesario, se reforzarán las explicaciones en español.<br /></p>\n<p style=\"text-align: justify;\">DESCRIPCIÓN GENERAL<br />En primer lugar, se explicarán tanto los objetivos, criterios de evaluación y producto final como contenidos de la unidad didáctica, así como las estructuras básicas de gramática y vocabulario base para poder comenzar nuestra situación de aprendizaje. A continuación, se presentará la situación de aprendizaje en donde, a través del personaje de Alicia, se explicarán los lugares y celebraciones típicas de Londres (The London Eye, Big Ben, etc.) y<br />Andalucía (Sevilla y la Feria de Abril, entre otras). Posteriormente, el alumnado trabajará por parejas o grupos, de manera que cada grupo se centre en una ciudad inglesa y en una provincia andaluza y analice su cultura, patrimonio, gastronomía, fiesta, tradición popular (folklore), etcétera. Todo el trabajo del alumnado será supervisado y guiado por el/la profesor/a. Además, se realizarán actividades en clase y en casa (readings, listenings, etc.)<br />que sirvan de ilustración y refuerzo al alumnado, relacionadas con el contenido que estamos trabajando y tienen que elaborar. Es decir, para poder conocer la riqueza patrimonial y cultural de ciudades inglesas y andaluzas, el alumnado practicará la comprensión oral y escrita mediante vídeos, textos y actividades digitales; la expresión oral a través de role-plays, presentaciones y podcast. Y la expresión escrita se reforzará mediante la<br />creación de textos descriptivos y una guía turística digital.<br /></p>\n<p style=\"text-align: justify;\">El alumnado también reforzará el uso de estructuras gramaticales que se estudiarán durante esta unidad (pasado simple, conectores, descripciones); estrategias de aprendizaje como inferencia, comparación y síntesis de información; el trabajo cooperativo y la participación activa en el aula.<br />Además, los/as alumnos/as desarrollarán, entre otras, la competencia intercultural, comparando culturas inglesa y andaluza; la competencia digital, mediante el uso de herramientas como Canva, Genially, aplicaciones de grabación(Flip, CapCut, etc.), etcétera. Y la conciencia social y medioambiental, vinculada a los ODS (ciudades sostenibles,consumo responsable). Por ello, el producto final será la creación de una guía turística digital por parte de cada pareja o grupo sobre una ciudad inglesa y otra andaluza (nivel patrimonial y cultural: lugares emblemáticos, gastronomía, festividades, tradiciones, etc.) y la elaboración de un podcast o videoblog para reforzar la producción/expresión oral (destreza lingüística activa)<br /></p>\n<p style=\"text-align: justify;\">JUSTIFICACIÓN DE LA ELECCIÓN<br />En la actualidad, una parte significativa del alumnado de Educación Secundaria presenta un conocimiento limitado del patrimonio cultural que le rodea, tanto a nivel local (Andalucía) como internacional (países de habla inglesa). Este desconocimiento no responde a una falta de interés, sino a diversos factores como la influencia de contenidos globalizados, el predominio de aprendizajes descontextualizados o la escasa conexión entre los contenidos académicos y la realidad cercana del alumnado.<br />En muchos casos, el alumnado reconoce elementos culturales populares o estereotipados (como monumentos muy conocidos o festividades ampliamente difundidas), pero carece de una comprensión profunda del valor histórico, social y cultural de estos elementos. Del mismo modo, su conocimiento sobre culturas extranjeras, como la británica, suele ser superficial y basado en referencias mediáticas, sin una verdadera reflexión intercultural. Por ello, resulta fundamental diseñar situaciones de aprendizaje que permitan al alumnado descubrir, comprender y valorar la riqueza cultural tanto de su entorno como de otros contextos. Además, conocer el patrimonio cultural contribuye al desarrollo de una identidad personal y social más sólida, permitiendo al alumnado sentirse parte activa de su entorno y comprender su papel como ciudadano en una sociedad global.<br />La situación de aprendizaje “Through Wonderland: Alice’s Journey Across English and Andalusian Cities” se fundamenta en un enfoque competencial y significativo, en coherencia con la Ley Orgánica 3/2020 (LOMLOE) y el Real Decreto 217/2022. Su diseño parte de la necesidad de contextualizar el aprendizaje del inglés en situaciones reales y cercanas al alumnado, utilizando el viaje cultural como hilo conductor. A través del personaje de Alicia, se crea un entorno narrativo motivador que favorece la implicación del alumnado y facilita la adquisición de aprendizajes significativos. Asimismo, se integra el enfoque de los Objetivos de Desarrollo Sostenible (ODS), especialmente en relación con ciudades sostenibles, consumo responsable y acción por el clima, promoviendo valores de ciudadanía activa y responsable. Desde una perspectiva inclusiva, se aplican los principios del Diseño Universal para el Aprendizaje (DUA), garantizando el acceso, la participación y el progreso de todo el alumnado mediante la diversificación de actividades, recursos y formas de expresión. Incluso, la elaboración de productos finales auténticos (guía turística digital y podcast o videoblog) dota de funcionalidad al aprendizaje, favoreciendo la transferencia a contextos reales. Para llevar a cabo las actividades, es fundamental el uso de las TIC, por lo que en base a lo planteado en la rutina de pensamiento de la tarea 1.1., debemos tener en cuenta que el alumnado tiene que acceder prontamente a la plataforma elegida para no perder tiempo cuando se trabaje en clase. Para el trabajo en clase, es fundamental que al menos uno de la pareja tenga ordenador y acceso a internet.<br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk5-b5t24uju9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 2.3. PROTECCIÓN DE DATOS PERSONALES Y GARANTÍA DE DERECHOS DIGITALES</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.3. PROTECCIÓN DE DATOS PERSONALES Y GARANTÍA DE DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 2.3. PROTECCIÓN DE DATOS PERSONALES Y GARANTÍA DE DERECHOS DIGITALES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk5-b5t24uju9</odePageId>
+      <odeBlockId>20260504222903RODKMQ</odeBlockId>
+      <blockName>PROTECCIÓN DE DATOS PERSONALES Y GARANTÍAS DE DERECHOS DIGITALES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk5-b5t24uju9</odePageId>
+          <odeBlockId>20260504222903RODKMQ</odeBlockId>
+          <odeIdeviceId>idevice-1777909273094-o9wul702h</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/presentation/d/1E1WizBEMYstR6d0tYoBaM9FkCseyPbq0KM0tHX7uwd8/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mou6kzk5-b5t24uju9</odePageId>
+      <odeBlockId>20260504222903HKRZKZ</odeBlockId>
+      <blockName>HERRAMIENTAS Y RECURSOS HABITUALES EN MIS CLASES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk5-b5t24uju9</odePageId>
+          <odeBlockId>20260504222903HKRZKZ</odeBlockId>
+          <odeIdeviceId>idevice-1777910511743-yls05d5ew</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://www.notion.so/HERRAMIENTAS-Y-RECURSOS-HABITUALES-EN-MIS-CLASES-34bccfa91260801f84e2c77bea9bce87?source=copy_link">https://www.notion.so/HERRAMIENTAS-Y-RECURSOS-HABITUALES-EN-MIS-CLASES-34bccfa91260801f84e2c77bea9bce87?source=copy_link</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777910511743-yls05d5ew","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://www.notion.so/HERRAMIENTAS-Y-RECURSOS-HABITUALES-EN-MIS-CLASES-34bccfa91260801f84e2c77bea9bce87?source=copy_link\">https://www.notion.so/HERRAMIENTAS-Y-RECURSOS-HABITUALES-EN-MIS-CLASES-34bccfa91260801f84e2c77bea9bce87?source=copy_link</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk5-9ppoltgv2</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 4.1. DESCRIPCIÓN DEL PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.1. DESCRIPCIÓN DEL PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 4.1. DESCRIPCIÓN DEL PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk5-9ppoltgv2</odePageId>
+      <odeBlockId>20260504222903WKMKPR</odeBlockId>
+      <blockName>DESCRIPCIÓN DEL PRODUCTO FINAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk5-9ppoltgv2</odePageId>
+          <odeBlockId>20260504222903WKMKPR</odeBlockId>
+          <odeIdeviceId>idevice-1777909634636-9ed9rzidj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: justify;">El producto final en la unidad 7 “Through Wonderland: Alice’s cultural journey across English and Andalusian cities” que el alumnado de 3º ESO en la materia de inglés tiene que realizar por parejas o grupos consta de dos tareas. Una de ellas es la elaboración de una guía turística digital y, la otra, un audio/podcast explicando dicha guía turística o resaltando alguna experiencia vivida bien en la ciudad inglesa bien en la provincia andaluza elegida.</p>
+<p style="text-align: justify;">Para ello, voy a proponer varias herramientas para cada tarea, teniendo en cuenta que, aunque estas herramientas digitales son fáciles e intuitivas, es cierto que debemos tenemos que proporcionar facilidades para el alumnado que lo necesite (DUA)</p>
+<p style="text-align: justify;">Herramientas que el alumnado puede utilizar para realizar la guía turística digital: </p>
+<p style="text-align: justify;">Google Slides permite integrar texto, imágenes, enlaces, videos y mapas. Esto hace que la creación de una guía turística digital sea flexible y adaptada a diversas necesidades pedagógicas. Al ser una herramienta basada en la nube, se puede acceder desde cualquier dispositivo con conexión a Internet, lo cual es fundamental en un entorno escolar donde los dispositivos pueden ser limitados. Los estudiantes pueden trabajar de forma colaborativa, fomentando el aprendizaje cooperativo. El alumnado de 3º de ESO, incluso aquellos con menor competencia digital, pueden aprender rápidamente a utilizarla. <br />Genially  nos facilita el poder realizar presentaciones interactivas, lo que es ideal para una guía turística digital. Los estudiantes pueden incluir enlaces a sitios web, videos de lugares turísticos, animaciones, mapas interactivos, lo cual hace que la guía sea atractiva y dinámica. Además, es fácil de usar, y ofrece suficientes herramientas avanzadas para que los estudiantes de 3º de ESO desarrollen habilidades más complejas de diseño y multimedia. Esto fomenta la creatividad, un aspecto clave en la motivación del alumnado. Utilizar Genially contribuye al desarrollo de la competencia digital de los estudiantes, ya que deben aprender a crear un producto digital que combine texto, imágenes y elementos interactivos de manera efectiva. <br /> </p>
+<p style="text-align: justify;">Canva permite a los estudiantes crear diseños visuales impactantes de manera sencilla. Con una interfaz intuitiva y muchas plantillas predefinidas, los estudiantes pueden enfocarse en el contenido (escrito en inglés) sin complicarse con el diseño, lo que es ideal para el nivel de 3º de ESO. Canva facilita la creación de productos finales visualmente llamativos, permitiendo a los estudiantes expresarse de manera creativa y profesional en inglés. <br />Herramientas que el alumnado puede utilizar para realizar el audio:</p>
+<p style="text-align: justify;">Mote (Extensión de Chrome) Graba mensajes de voz de forma rápida dentro de plataformas como Google Classroom, Gmail y documentos de Google. Por lo que su integración es directa con herramientas educativas. Como profesor, puedes utilizar Mote para dar retroalimentación personalizada en formato de voz a los estudiantes. Esto también permite que los estudiantes graben mensajes en inglés como parte de sus actividades de expresión oral. El hecho de que los estudiantes puedan grabar directamente en un documento o tarea les permite expresar sus ideas rápidamente, y como la grabación de voz es más interactiva y dinámica que el texto escrito, puede aumentar la motivación, especialmente en estudiantes con dificultades de escritura.  <br /> </p>
+<p style="text-align: justify;">Wavacity ofrece a los estudiantes una plataforma sencilla de edición sin necesidad de instalar software. Es útil para estudiantes con dificultades cognitivas o de atención, que pueden beneficiarse de una herramienta fácil de usar para mejorar sus grabaciones sin sentirse abrumados por opciones complicadas.  <br /> </p>
+<p style="text-align: justify;">Ivoox es una plataforma gratuita y accesible para los estudiantes, que les permite grabar, editar y distribuir su podcast de manera sencilla. El hecho de que sea una plataforma en español, con un enfoque popular en los podcasts, facilita la adopción por parte de los estudiantes y les permite experimentar con una plataforma que tiene gran presencia en el ámbito hispanohablante. Debemos resaltar que  una plataforma fácil de usar, lo cual es ideal para los estudiantes de 3º de ESO que no requieren un conocimiento técnico profundo para grabar, editar y subir su podcast. <br />El centro además dispone de un laboratorio de idiomas donde el alumnado puede realizar ambas tareas en un ambiente propicio, utilizando el material del centro (ordenadores, portátiles, micrófonos, etcétera)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777909634636-9ed9rzidj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: justify;\">El producto final en la unidad 7 “Through Wonderland: Alice’s cultural journey across English and Andalusian cities” que el alumnado de 3º ESO en la materia de inglés tiene que realizar por parejas o grupos consta de dos tareas. Una de ellas es la elaboración de una guía turística digital y, la otra, un audio/podcast explicando dicha guía turística o resaltando alguna experiencia vivida bien en la ciudad inglesa bien en la provincia andaluza elegida.</p>\n<p style=\"text-align: justify;\">Para ello, voy a proponer varias herramientas para cada tarea, teniendo en cuenta que, aunque estas herramientas digitales son fáciles e intuitivas, es cierto que debemos tenemos que proporcionar facilidades para el alumnado que lo necesite (DUA)</p>\n<p style=\"text-align: justify;\">Herramientas que el alumnado puede utilizar para realizar la guía turística digital: </p>\n<p style=\"text-align: justify;\">Google Slides permite integrar texto, imágenes, enlaces, videos y mapas. Esto hace que la creación de una guía turística digital sea flexible y adaptada a diversas necesidades pedagógicas. Al ser una herramienta basada en la nube, se puede acceder desde cualquier dispositivo con conexión a Internet, lo cual es fundamental en un entorno escolar donde los dispositivos pueden ser limitados. Los estudiantes pueden trabajar de forma colaborativa, fomentando el aprendizaje cooperativo. El alumnado de 3º de ESO, incluso aquellos con menor competencia digital, pueden aprender rápidamente a utilizarla. <br />Genially  nos facilita el poder realizar presentaciones interactivas, lo que es ideal para una guía turística digital. Los estudiantes pueden incluir enlaces a sitios web, videos de lugares turísticos, animaciones, mapas interactivos, lo cual hace que la guía sea atractiva y dinámica. Además, es fácil de usar, y ofrece suficientes herramientas avanzadas para que los estudiantes de 3º de ESO desarrollen habilidades más complejas de diseño y multimedia. Esto fomenta la creatividad, un aspecto clave en la motivación del alumnado. Utilizar Genially contribuye al desarrollo de la competencia digital de los estudiantes, ya que deben aprender a crear un producto digital que combine texto, imágenes y elementos interactivos de manera efectiva. <br /> </p>\n<p style=\"text-align: justify;\">Canva permite a los estudiantes crear diseños visuales impactantes de manera sencilla. Con una interfaz intuitiva y muchas plantillas predefinidas, los estudiantes pueden enfocarse en el contenido (escrito en inglés) sin complicarse con el diseño, lo que es ideal para el nivel de 3º de ESO. Canva facilita la creación de productos finales visualmente llamativos, permitiendo a los estudiantes expresarse de manera creativa y profesional en inglés. <br />Herramientas que el alumnado puede utilizar para realizar el audio:</p>\n<p style=\"text-align: justify;\">Mote (Extensión de Chrome) Graba mensajes de voz de forma rápida dentro de plataformas como Google Classroom, Gmail y documentos de Google. Por lo que su integración es directa con herramientas educativas. Como profesor, puedes utilizar Mote para dar retroalimentación personalizada en formato de voz a los estudiantes. Esto también permite que los estudiantes graben mensajes en inglés como parte de sus actividades de expresión oral. El hecho de que los estudiantes puedan grabar directamente en un documento o tarea les permite expresar sus ideas rápidamente, y como la grabación de voz es más interactiva y dinámica que el texto escrito, puede aumentar la motivación, especialmente en estudiantes con dificultades de escritura.  <br /> </p>\n<p style=\"text-align: justify;\">Wavacity ofrece a los estudiantes una plataforma sencilla de edición sin necesidad de instalar software. Es útil para estudiantes con dificultades cognitivas o de atención, que pueden beneficiarse de una herramienta fácil de usar para mejorar sus grabaciones sin sentirse abrumados por opciones complicadas.  <br /> </p>\n<p style=\"text-align: justify;\">Ivoox es una plataforma gratuita y accesible para los estudiantes, que les permite grabar, editar y distribuir su podcast de manera sencilla. El hecho de que sea una plataforma en español, con un enfoque popular en los podcasts, facilita la adopción por parte de los estudiantes y les permite experimentar con una plataforma que tiene gran presencia en el ámbito hispanohablante. Debemos resaltar que  una plataforma fácil de usar, lo cual es ideal para los estudiantes de 3º de ESO que no requieren un conocimiento técnico profundo para grabar, editar y subir su podcast. <br />El centro además dispone de un laboratorio de idiomas donde el alumnado puede realizar ambas tareas en un ambiente propicio, utilizando el material del centro (ordenadores, portátiles, micrófonos, etcétera)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk6-g01gb7msx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 5.1. DOS HERRAMIENTAS DE CURACIÓN</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 5.1. DOS HERRAMIENTAS DE CURACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 5.1. DOS HERRAMIENTAS DE CURACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk6-g01gb7msx</odePageId>
+      <odeBlockId>20260504222903QXUHMH</odeBlockId>
+      <blockName>DOS HERRAMIENTAS DE CURACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk6-g01gb7msx</odePageId>
+          <odeBlockId>20260504222903QXUHMH</odeBlockId>
+          <odeIdeviceId>idevice-1777909807849-mz4ogs7cx</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/presentation/d/1JNMjRD3a-UqzMcO8vAH8t4Zx6B5QcKh6-pqdU2dNA-k/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mou6kzk6-g01gb7msx</odePageId>
+      <odeBlockId>20260504222903GYSYRG</odeBlockId>
+      <blockName>HERRAMIENTAS Y RECURSOS HABITUALES EN MIS CLASES NOTION</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk6-g01gb7msx</odePageId>
+          <odeBlockId>20260504222903GYSYRG</odeBlockId>
+          <odeIdeviceId>20260504222048368240</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Herramientas y recursos habituales en mis clases</p>
+<p><a href="https://drive.google.com/file/d/14YqrQHXlx44CYcEOVsO8WxmHtij0VjMz/view?usp=sharing">https://drive.google.com/file/d/14YqrQHXlx44CYcEOVsO8WxmHtij0VjMz/view?usp=sharing</a></p>
+<p><br></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260504222048368240","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Herramientas y recursos habituales en mis clases</p>\n<p><a href=\"https://drive.google.com/file/d/14YqrQHXlx44CYcEOVsO8WxmHtij0VjMz/view?usp=sharing\">https://drive.google.com/file/d/14YqrQHXlx44CYcEOVsO8WxmHtij0VjMz/view?usp=sharing</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk6-vx79i1dbg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 7.1. LÍNEA TEMPORAL</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 7.1. LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 7.1. LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk6-vx79i1dbg</odePageId>
+      <odeBlockId>20260504222903OFRBNA</odeBlockId>
+      <blockName>LÍNEA TEMPORAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk6-vx79i1dbg</odePageId>
+          <odeBlockId>20260504222903OFRBNA</odeBlockId>
+          <odeIdeviceId>idevice-1777910625815-fl82bpctm</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/drawings/d/1cffiJJuCojBweqdJ2UtO_QX2n_lkZbelCDCbIjusUpU/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk6-7yh1l9gly</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 6.1. CRITERIOS DE EVALUACIÓN ASOCIADOS A ACTIVIDADES</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 6.1. CRITERIOS DE EVALUACIÓN ASOCIADOS A ACTIVIDADES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 6.1. CRITERIOS DE EVALUACIÓN ASOCIADOS A ACTIVIDADES</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk6-7yh1l9gly</odePageId>
+      <odeBlockId>20260504222903DOHQCE</odeBlockId>
+      <blockName>CRITERIOS DE EVALUACIÓN ASOCIADOS A ACTIVIDADES</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk6-7yh1l9gly</odePageId>
+          <odeBlockId>20260504222903DOHQCE</odeBlockId>
+          <odeIdeviceId>idevice-1777910747468-8wz4w90a4</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1Q7F49OjGsI5wdl2PnuFvUAlRgVkben_VaPcQdp9H6NY/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk7-soitrdrci</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Tarea 8.1. INSTRUMENTOS DE EVALUACIÓN</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 8.1. INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Tarea 8.1. INSTRUMENTOS DE EVALUACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk7-soitrdrci</odePageId>
+      <odeBlockId>20260504222903QUBQZD</odeBlockId>
+      <blockName>INSTRUMENTOS DE EVALUACIÓN</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk7-soitrdrci</odePageId>
+          <odeBlockId>20260504222903QUBQZD</odeBlockId>
+          <odeIdeviceId>idevice-1777910939595-kdcpd56tw</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/16cBwpysS1_q1OBN1d6Hovoo_0dGGJ9qI8-58u4fuHCo/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk7-zme58uvpp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DE LA SITUACIÓN DEL APRENDIZAJE</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DE LA SITUACIÓN DEL APRENDIZAJE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DE LA SITUACIÓN DEL APRENDIZAJE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk7-zme58uvpp</odePageId>
+      <odeBlockId>20260504222903UVTBMY</odeBlockId>
+      <blockName>ALICE&apos;S MISSION</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk7-zme58uvpp</odePageId>
+          <odeBlockId>20260504222903UVTBMY</odeBlockId>
+          <odeIdeviceId>idevice-1777913617717-4g8m6hh14</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Hello, explorer! </p>
+<p>My name is Alice, and I need your help! I work for an international travel agency, but we have a big problem… We need new, creative travel guides, and YOU are the perfect team for this mission. </p>
+<p>Your mission:<br />You will become a travel guide and create an amazing project in English.</p>
+<p>You must:</p>
+<p>Choose one English-speaking city 🇬🇧<br />Choose one Andalusian province or city 🇪🇸<br />Explore their culture, food, traditions, and famous places<br /></p>
+<p>Then, you will create:</p>
+<p><strong>A digital tourist guide</strong> (Google Slides, Canva or Genially)<br /><strong>An audioblog</strong> where you speak like a real tour guide</p>
+<p>⚖️ But there is a challenge…<br />You must compare both places and answer:</p>
+<p>Which is bigger?<br />Which is more interesting?<br />What do they have in common?</p>
+<p>At the end, you will recommend one place to visit!</p>
+<p>Remember:<br />You are not just students… You are travel experts </p>
+<p>Are you ready to discover, compare and create?</p>
+<p>Let’s start the adventure!</p>
+<p> </p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777913617717-4g8m6hh14","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Hello, explorer! </p>\n<p>My name is Alice, and I need your help! I work for an international travel agency, but we have a big problem… We need new, creative travel guides, and YOU are the perfect team for this mission. </p>\n<p>Your mission:<br />You will become a travel guide and create an amazing project in English.</p>\n<p>You must:</p>\n<p>Choose one English-speaking city 🇬🇧<br />Choose one Andalusian province or city 🇪🇸<br />Explore their culture, food, traditions, and famous places<br /></p>\n<p>Then, you will create:</p>\n<p><strong>A digital tourist guide</strong> (Google Slides, Canva or Genially)<br /><strong>An audioblog</strong> where you speak like a real tour guide</p>\n<p>⚖️ But there is a challenge…<br />You must compare both places and answer:</p>\n<p>Which is bigger?<br />Which is more interesting?<br />What do they have in common?</p>\n<p>At the end, you will recommend one place to visit!</p>\n<p>Remember:<br />You are not just students… You are travel experts </p>\n<p>Are you ready to discover, compare and create?</p>\n<p>Let’s start the adventure!</p>\n<p> </p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk7-h5el1dqus</odePageId>
+  <odeParentPageId>page-mou6kzk7-zme58uvpp</odeParentPageId>
+  <pageName>Alice in Wonderland</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alice in Wonderland</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Alice in Wonderland</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Alice in Wonderland</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk7-h5el1dqus</odePageId>
+      <odeBlockId>20260504222903JYDMFL</odeBlockId>
+      <blockName>Alice in Wonderland</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk7-h5el1dqus</odePageId>
+          <odeBlockId>20260504222903JYDMFL</odeBlockId>
+          <odeIdeviceId>idevice-1777914008822-pu864zarj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Alice in Wonderland </p>
+<figure class="exe-figure exe-media position-center license-standard-youtube" style="width: 560px;" id="fig_fr5cz9r6d"><iframe width="560" height="314" src="https://www.youtube.com/embed/Oc7WuYfGbrA" allowfullscreen="allowfullscreen" data-mce-fragment="1"></iframe>
+<figcaption class="figcaption"><a href="https://www.youtube.com/watch?v=Oc7WuYfGbrA" target="_blank" class="author" rel="noopener">Youtube</a> - <a href="https://www.youtube.com/watch?v=Oc7WuYfGbrA" target="_blank" class="title" rel="noopener"><em>https://www.youtube.com/watch?v=Oc7WuYfGbrA</em></a> <span class="license"><span class="sep">(</span><a href="https://www.youtube.com/static?template=terms" rel="license nofollow noopener" target="_blank">Licencia de YouTube estándar</a><span class="sep">)</span></span></figcaption>
+</figure>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777914008822-pu864zarj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Alice in Wonderland </p>\n<figure class=\"exe-figure exe-media position-center license-standard-youtube\" style=\"width: 560px;\" id=\"fig_fr5cz9r6d\"><iframe width=\"560\" height=\"314\" src=\"https://www.youtube.com/embed/Oc7WuYfGbrA\" allowfullscreen=\"allowfullscreen\" data-mce-fragment=\"1\"></iframe>\n<figcaption class=\"figcaption\"><a href=\"https://www.youtube.com/watch?v=Oc7WuYfGbrA\" target=\"_blank\" class=\"author\" rel=\"noopener\">Youtube</a> - <a href=\"https://www.youtube.com/watch?v=Oc7WuYfGbrA\" target=\"_blank\" class=\"title\" rel=\"noopener\"><em>https://www.youtube.com/watch?v=Oc7WuYfGbrA</em></a> <span class=\"license\"><span class=\"sep\">(</span><a href=\"https://www.youtube.com/static?template=terms\" rel=\"license nofollow noopener\" target=\"_blank\">Licencia de YouTube estándar</a><span class=\"sep\">)</span></span></figcaption>\n</figure>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk8-mgrzdzezk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk8-mgrzdzezk</odePageId>
+      <odeBlockId>20260504222903HLYMOV</odeBlockId>
+      <blockName>GUÍA DIDÁCTICA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk8-mgrzdzezk</odePageId>
+          <odeBlockId>20260504222903HLYMOV</odeBlockId>
+          <odeIdeviceId>idevice-1777913016031-k5z5oro43</odeIdeviceId>
+          <odeIdeviceTypeName>external-website</odeIdeviceTypeName>
+          <htmlView><![CDATA[      <div id="iframeWebsiteIdevice">       <iframe src="https://docs.google.com/document/d/1wnwx41Y6Vj9Lwj6HygLz5bEkQwsR-QhLVc3C_BVb0zE/edit?usp=sharing" size="2" width="600" height="300" style="width:100%;">      </iframe>      <div class="iframe-error-message" style="display:none;">No se puede mostrar un iframe en HTTP en una web HTTPS.</div>       </div>      ]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk8-f1x6hl70g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRINCIPIOS DUA</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRINCIPIOS DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRINCIPIOS DUA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk8-f1x6hl70g</odePageId>
+      <odeBlockId>20260504222903LXXFYZ</odeBlockId>
+      <blockName>PRINCIPIOS DUA</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk8-f1x6hl70g</odePageId>
+          <odeBlockId>20260504222903LXXFYZ</odeBlockId>
+          <odeIdeviceId>idevice-1777915581797-dtorcxxv6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>PRINCIPIOS DUA</p>
+<p><a href="https://educadua.es/doc/dua/dua_pautas_2_0.pdf">https://educadua.es/doc/dua/dua_pautas_2_0.pdf</a></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1777915581797-dtorcxxv6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>PRINCIPIOS DUA</p>\n<p><a href=\"https://educadua.es/doc/dua/dua_pautas_2_0.pdf\">https://educadua.es/doc/dua/dua_pautas_2_0.pdf</a></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mou6kzk8-9gf23c6er</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INFORMACIÓN GENERAL</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INFORMACIÓN GENERAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INFORMACIÓN GENERAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INFORMACIÓN GENERAL</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mou6kzk8-9gf23c6er</odePageId>
+      <odeBlockId>20260504222903SRVTCZ</odeBlockId>
+      <blockName>INFORMACIÓN GENERAL</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mou6kzk8-9gf23c6er</odePageId>
+          <odeBlockId>20260504222903SRVTCZ</odeBlockId>
+          <odeIdeviceId>idevice-1777911264822-xwjryeqdd</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Unit 7.&nbsp;“THROUGH WONDERLAND: ALICE’S CULTURAL JOURNEY ACROSS ENGLISH AND ANDALUSIAN CITIES”</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">In this learning situation, students will travel alongside Alice, inspired by Alice in Wonderland, through iconic English-speaking cities such as London and Oxford, and Andalusian cities like Seville. Through this imaginative journey, learners will explore cultural traditions such as Easter at London Zoo, the Oxford-Cambridge Boat Race, St. George’s Day, and the Seville April Fair.
+Students will develop communicative competence in English while discovering cultural diversity, sustainability, healthy lifestyles, etc.</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Antonia Esther Sánchez Ballester</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">creative commons: attribution - share alike 4.0</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
